@@ -1,126 +1,157 @@
-## Hi👋, I'm Shehroz Jamal
+# 👋 Hi, I'm Shehroz Jamal
 
 <div align="center">
 
-### Senior QA Engineer &nbsp;|&nbsp; Automation Engineer &nbsp;|&nbsp; GEN-AI Tester
+### Senior QA Engineer | Manual QA | Automation QA | AI-Assisted Testing
 
-*Engineering quality through intelligent test automation and AI-driven QA innovation*
+Building reliable software through thoughtful testing, maintainable automation, and continuous quality improvement.
 
-[![Email](https://img.shields.io/badge/Email-shehroz.jamal@yahoo.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shehroz.jamal@yahoo.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-qasim--hassan-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shehroz-jamal-7252b4a8/)
-[![GitHub](https://img.shields.io/badge/GitHub-Sherryy-7?style=flat&logo=github&logoColor=white)](https://github.com/Sherryy-7)
-
-![AWS Community Builder](https://img.shields.io/badge/AWS-Community%20Builder-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![Experience](https://img.shields.io/badge/Experience-5%2B%20Years-blue?style=flat)
-![Students](https://img.shields.io/badge/Students%20Trained-1000%2B-green?style=flat)
+[![Email](https://img.shields.io/badge/Email-shehroz.jamal%40yahoo.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shehroz.jamal@yahoo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shehroz-jamal-7252b4a8/?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shehroz-jamal-7252b4a8/)
+[![GitHub](https://img.shields.io/badge/GitHub-Sherryy--7-181717?style=flat&logo=github&logoColor=white)](https://github.com/Sherryy-7)
 
 </div>
 
 ## 🚀 About Me
 
-Experienced **Senior Data Engineer** specializing in enterprise-scale data platform architecture and cloud infrastructure optimization. I transform complex business requirements into scalable, production-ready data solutions across **Microsoft Azure**, **AWS**, and **Snowflake** ecosystems.
+I'm a **Senior QA Engineer** with **8+ years of experience** in software quality assurance, covering manual testing, test automation, functional testing, regression testing, and exploratory testing.
 
-| Highlight | Detail |
-|-----------|--------|
-| 🏗️ Architecture | Medallion Lakehouse reducing processing time by **40–67%** |
-| 🎓 Education | Trained **1,000+ students** in production-grade data engineering |
-| 🤖 Innovation | Pioneered AI-assisted autonomous data operations |
-| 🏆 Recognition | AWS Community Builder · Databricks & Snowflake Certified · Gold Medalist |
+I work on improving software quality through structured test coverage, reusable automation frameworks, clear defect reporting, and collaboration throughout the software development lifecycle.
+
+My automation toolkit includes **Playwright, JavaScript, TypeScript, Selenium, and Appium**. I'm also exploring AI-assisted quality engineering using **Playwright MCP** and modern AI testing workflows.
+
+- 🔍 Manual, Functional, Regression, Smoke, and Exploratory Testing
+- 🤖 Web test automation with Playwright and Selenium
+- 📱 Mobile application testing and automation with Appium
+- 🧪 BDD automation with Cucumber and Gherkin
+- 🏗️ Page Object Model (POM), Hybrid, and Data-Driven Frameworks
+- 🔌 API testing and request/response validation
+- 📊 Allure and Playwright HTML reporting
+- 🔄 Git, GitHub Actions, and CI/CD workflows
+- 🧠 AI-assisted testing and Playwright MCP
 
 ## 💼 Professional Experience
 
-**🌟 Senior Data Engineer** — [Tradeweb Markets](https://www.tradeweb.com/) &nbsp;`Oct 2025 – Present`
-> Built SFTP-to-Snowflake pipelines achieving **99% SLA** · Led Prefect 2→3 migration across 5+ production workflows
+### Senior QA Engineer — Moniepoint Inc.
+**July 2023 – Present**
 
-**💙 Senior Data Engineer** — [Norstella](https://www.norstella.com/) (Apollo Project) &nbsp;`Dec 2023 – Present`
-> Unified Azure + AWS infrastructure for biopharma platform · **40% workload reduction** via dynamic query generation
+- Contribute to quality assurance for fintech and banking-related applications.
+- Perform manual, functional, regression, exploratory, and API testing.
+- Work with test automation using Playwright, JavaScript, and TypeScript.
+- Validate application workflows, business rules, and API integrations.
+- Support release quality through structured test execution and defect reporting.
 
-**🔷 Data Engineer II** — [Royal Cyber Inc.](https://www.linkedin.com/company/202963/) &nbsp;`Oct 2023 – Oct 2025`
-> Designed Medallion Lakehouse (**40% faster**) · Optimized ADF pipelines (**67% improvement**)
+### Senior QA Engineer — Folio3 Software
+**July 2020 – July 2023**
 
-[**View Full Experience on LinkedIn →**](https://www.linkedin.com/in/qasim-hassan/)
+- Performed end-to-end testing of web applications and enterprise software.
+- Worked across manual testing, automation testing, API testing, and regression testing.
+- Developed and maintained automation solutions using Selenium and Java.
+- Supported API testing, database validation, and test execution.
+- Received **4 Hot Shot nominations in 2022** for performance and contributions.
 
-## 🛠️ Technical Expertise
+### SQA Analyst — Contour Software
+**February 2020 – July 2020**
 
-<div align="center">
+- Performed software quality assurance and functional testing.
+- Executed test cases, documented defects, and verified fixes.
+- Supported regression testing and application quality validation.
 
-| Category | Technologies |
-|----------|-------------|
-| **☁️ Cloud Platforms** | `Azure` `AWS` `Snowflake` |
-| **📊 Data Platforms** | `Databricks` `Delta Lake` `Azure Synapse` `Redshift` `Snowflake` |
-| **⚙️ Processing** | `Apache Spark` `PySpark` `Apache Kafka` `Apache Flink` |
-| **🎛️ Orchestration** | `Apache Airflow` `Prefect` `DBT` `AWS Step Functions` |
-| **🐍 Languages** | `Python` `SQL` `Shell` `Spark SQL` |
-| **🏗️ Architecture** | `Medallion Architecture` `Data Lakehouse` `Data Mesh` `Event-Driven Pipelines` |
-| **🔐 Governance** | `Unity Catalog` `Snowflake RBAC` `Data Lineage` `Data Quality Frameworks` |
-| **📈 DevOps** | `Docker` `Terraform` `Git` `GitHub Actions` `GitLab CI/CD` |
-| **👁️ Monitoring** | `Grafana` `Prometheus` `Coralogix` `CloudWatch` `PagerDuty` |
-| **📊 BI & Analytics** | `Power BI` `Amazon QuickSight` `Looker` |
+### SQA Engineer — Binary Vibes
+**May 2019 – February 2020**
 
-</div>
+- Performed manual and functional testing of software applications.
+- Identified, documented, and tracked software defects.
+- Supported test execution and quality validation activities.
 
-## 🏆 Certifications & Recognition
+### QA Executive — We4DO
+**March 2018 – April 2019**
 
-<div align="center">
+- Performed manual testing and application quality checks.
+- Executed test scenarios and reported defects.
+- Supported functional validation and software release testing.
 
-| Certification | Issuer | Status |
-|:---|:---|:---:|
-| Databricks Data Engineer Associate | Databricks | ✅ |
-| Databricks Spark Developer 3.0 | Databricks | ✅ |
-| SnowPro Core Certified | Snowflake | ✅ |
-| AWS Data Engineering Associate | Amazon | ✅ |
-| Microsoft Certified Python Programmer | Microsoft | ✅ |
-| Udacity Data Engineering Nanodegree | Udacity | ✅ |
-| Master Azure Data Analytics | Udemy | ✅ |
+## 🛠️ Technical Skills
 
-**AWS Community Builder** · **Gold Medalist — Computer Engineering** · **Deep Learning Scholar** · **Intel Edge AI Scholar**
+| Category | Technologies & Practices |
+|---|---|
+| **Manual QA** | Functional Testing, Regression Testing, Smoke Testing, Sanity Testing, Exploratory Testing |
+| **Automation** | Playwright, Selenium, Appium |
+| **Languages** | JavaScript, TypeScript, Java |
+| **BDD** | Cucumber, Gherkin |
+| **Framework Design** | Page Object Model (POM), Hybrid Framework, Data-Driven Testing |
+| **API Testing** | API Testing, Request/Response Validation |
+| **Reporting** | Allure Reports, Playwright HTML Reports |
+| **Version Control** | Git, GitHub |
+| **CI/CD** | GitHub Actions, Continuous Integration |
+| **AI-Assisted QA** | Playwright MCP, AI-assisted test automation |
+| **Cloud & DevOps** | AWS, Azure, CI/CD fundamentals |
 
-</div>
+## 💻 Featured Projects
 
-## ⭐ Key Achievements
+### 1. Playwright with MCP — Cucumber BDD Automation
+**Tech Stack:** Playwright · TypeScript · Cucumber · Gherkin · Allure · MCP
 
-| Achievement | Detail |
-|-------------|--------|
-| 🎯 40–67% Performance Gains | Optimized pipelines across Azure, AWS, and Snowflake |
-| 🎓 1,000+ Students Trained | Lead instructor in production-grade data engineering |
-| 🏛️ Enterprise Governance | Implemented Data Mesh & Unity Catalog at scale |
-| 🤖 AI-Assisted Engineering | Pioneered autonomous data operations using Claude Code |
-| 🌍 48+ Global Collaborators | Led open-source projects for social impact |
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github&logoColor=white)](https://github.com/Sherryy-7/Playwright-with-MCP)
 
-## 📚 Featured Projects
+- Implemented automated cart test scenarios using Cucumber BDD.
+- Organized test coverage with reusable Page Object Model components.
+- Integrated Allure reporting for test execution results.
+- Added `@sanity` and `@regression` tags to support targeted test runs.
+- Implemented authentication setup and storage-state reuse.
+- Added TypeScript validation to the project workflow.
 
-| Project | Stack | Impact |
-|---------|-------|--------|
-| 🔷 **Microsoft Fabric Lakehouse** | PySpark · Power BI Direct Lake | Real-time API ingestion with end-to-end analytics |
-| 💙 **Azure Medallion Architecture** | ADF · Databricks · Delta Lake | **40% faster** processing with **99% SLA** |
-| 🔐 **Enterprise Data Governance** | Unity Catalog · Data Mesh | Multi-level access control & lineage at Humana |
-| ⚡ **ADF Pipeline Optimization** | ADF · Spark · Intelligent Partitioning | **67% runtime improvement** at Niagara Bottling |
+### 2. SauceDemo — Playwright Automation Framework
+**Tech Stack:** Playwright · JavaScript · POM · GitHub Actions · Allure
+
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github&logoColor=white)](https://github.com/Sherryy-7/saucelabs-playwright-automation)
+
+- Built a maintainable Playwright automation framework.
+- Applied Page Object Model and data-driven testing practices.
+- Configured cross-browser test execution.
+- Integrated GitHub Actions for CI test execution.
+- Added HTML and Allure reporting.
+
+## 🧪 QA Engineering Practices
+
+| Area | Focus |
+|---|---|
+| **Test Planning** | Test scenarios, test cases, risk-based coverage |
+| **Functional QA** | UI validation, workflows, business rules |
+| **Regression QA** | Change-impact analysis and existing functionality |
+| **Automation** | Reusable, readable, maintainable automated tests |
+| **Debugging** | Failure analysis, logs, screenshots, and traces |
+| **CI/CD** | Automated execution and test reporting |
+| **AI in QA** | Exploring AI-powered testing and evaluation workflows |
+
+## 🎯 Current Learning & Interests
+
+- AI-powered software testing and LLM evaluation
+- Playwright MCP and AI-assisted automation
+- Advanced Playwright and TypeScript
+- Scalable automation framework architecture
+- Continuous testing and CI/CD practices
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aiwithqasim&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)](https://github.com/aiwithqasim)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sherryy-7&show_icons=true&theme=tokyonight&include_all_commits=true)
 
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=qasim1020.qasim-hassan)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sherryy-7&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Sherryy-7&theme=tokyonight)
 
 </div>
 
 ## 🤝 Let's Connect
 
-I'm always open to discussing **data engineering**, **cloud architecture**, **mentoring**, and exciting new projects!
-
-| Channel | Link |
-|---------|------|
-| 📧 Email | [qasimhassan1020@gmail.com](mailto:qasimhassan1020@gmail.com) |
-| 🔗 LinkedIn | [linkedin.com/in/qasim-hassan](https://www.linkedin.com/in/qasim-hassan/) |
-| 📝 Medium | [qasim1020.medium.com](https://qasim1020.medium.com/) |
-| 💻 GitHub | [github.com/aiwithqasim](https://github.com/aiwithqasim) |
+- 📧 Email: [shehroz.jamal@yahoo.com](mailto:shehroz.jamal@yahoo.com)
+- 💻 GitHub: [github.com/Sherryy-7](https://github.com/Sherryy-7)
+- 🔗 LinkedIn: Add your LinkedIn profile URL here
 
 <div align="center">
 
-⭐ **If you find my work valuable, consider giving it a star!** ⭐
-
-*Built with passion for data engineering excellence*
+⭐ **Quality is not just about finding bugs; it's about building confidence in software.**
 
 </div>
