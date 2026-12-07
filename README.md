@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### Senior QA Engineer | Manual QA | Automation QA | AI-Assisted Testing
+### Senior QA Engineer | Manual QA Engineer| Automation QA | AI-Assisted Tester
 
 Building reliable software through thoughtful testing, maintainable automation, and continuous quality improvement.
 
