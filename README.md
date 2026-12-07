@@ -7,7 +7,7 @@
 Building reliable software through thoughtful testing, maintainable automation, and continuous quality improvement.
 
 [![Email](https://img.shields.io/badge/Email-shehroz.jamal%40yahoo.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shehroz.jamal@yahoo.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shehroz-jamal-7252b4a8/?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shehroz-jamal-7252b4a8/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shehroz-jamal-7252b4a8?style=flat&logo=linkedin&logoColor=white)]()
 [![GitHub](https://img.shields.io/badge/GitHub-Sherryy--7-181717?style=flat&logo=github&logoColor=white)](https://github.com/Sherryy-7)
 
 </div>
